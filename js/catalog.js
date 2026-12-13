@@ -104,9 +104,21 @@ function renderCatalog() {
       product.form,
       product.dosage,
       product.unit,
-    ].forEach((value) => {
+    ].forEach((value, index) => {
       const cell = document.createElement("td");
-      cell.textContent = value;
+
+      if (index === 0 && product.url) {
+        const link = document.createElement("a");
+
+        link.href = product.url;
+        link.textContent = value;
+        link.className = "product-link";
+
+        cell.appendChild(link);
+      } else {
+        cell.textContent = value;
+      }
+
       row.appendChild(cell);
     });
 

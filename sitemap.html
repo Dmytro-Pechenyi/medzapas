@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Карта сайту — МедЗапас</title>
+
+    <meta
+      name="description"
+      content="Карта сайту МедЗапас: перелік основних сторінок, лікарських засобів та статей про управління медичними запасами."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <a class="logo" href="index.html">Мед<span>Запас</span></a>
+
+        <nav class="navigation">
+          <a href="index.html">Головна</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="articles.html">Статті</a>
+          <a href="about.html">Про сайт</a>
+          <a href="contacts.html">Контакти</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <nav class="sitemap-content" aria-label="Карта сайту">
+            <h2>Карта сайту</h2>
+
+            <div class="sitemap-grid">
+              <!-- Перша колонка -->
+              <div class="sitemap-column">
+                <ul class="sitemap-list">
+                  <li>
+                    <a class="sitemap-main-link" href="index.html"> Головна </a>
+                  </li>
+
+                  <li>
+                    <a class="sitemap-main-link" href="about.html">
+                      Про сайт
+                    </a>
+                  </li>
+
+                  <li>
+                    <a class="sitemap-main-link" href="contacts.html">
+                      Контакти
+                    </a>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Друга колонка -->
+              <div class="sitemap-column">
+                <ul class="sitemap-list">
+                  <li>
+                    <a class="sitemap-main-link" href="catalog.html">
+                      Каталог
+                    </a>
+
+                    <ul class="sitemap-sublist">
+                      <li>
+                        <a
+                          class="sitemap-category-link"
+                          href="catalog.html?category=medicines"
+                        >
+                          Лікарські засоби
+                        </a>
+
+                        <ul class="sitemap-items">
+                          <li>
+                            <a href="medicines/paracetamol.html">
+                              Парацетамол 500 мг
+                            </a>
+                          </li>
+
+                          <li>
+                            <a href="medicines/ibuprofen.html">
+                              Ібупрофен 200 мг
+                            </a>
+                          </li>
+                        </ul>
+                      </li>
+
+                      <li>
+                        <a
+                          class="sitemap-category-link"
+                          href="catalog.html?category=devices"
+                        >
+                          Вироби медичного призначення
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Третя колонка -->
+              <div class="sitemap-column">
+                <ul class="sitemap-list">
+                  <li>
+                    <a class="sitemap-main-link" href="articles.html">
+                      Статті та корисні матеріали
+                    </a>
+
+                    <ul class="sitemap-sublist">
+                      <li>
+                        <a href="articles/inventory-accounting.html">
+                          Як організувати облік медичних запасів?
+                        </a>
+                      </li>
+
+                      <li>
+                        <a href="articles/expiration-control.html">
+                          Як контролювати терміни придатності препаратів?
+                        </a>
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <a class="logo footer-logo" href="index.html">
+          Мед<span>Запас</span>
+        </a>
+
+        <p>Інформаційний каталог медичних товарів.</p>
+
+        <a href="sitemap.html" aria-current="page"> Карта сайту </a>
+
+        <p class="copyright">© 2026 МедЗапас</p>
+        <p>Creator: dmytro.pechenyi@nure.ua</p>
+      </div>
+    </footer>
+  </body>
+</html>

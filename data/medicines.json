@@ -5,7 +5,8 @@
     "category": "Лікарські засоби",
     "form": "Таблетки",
     "dosage": "500 мг",
-    "unit": "таблетка"
+    "unit": "таблетка",
+    "url": "medicines/paracetamol.html"
   },
   {
     "id": 2,
@@ -13,6 +14,7 @@
     "category": "Лікарські засоби",
     "form": "Таблетки",
     "dosage": "200 мг",
-    "unit": "таблетка"
+    "unit": "таблетка",
+    "url": "medicines/ibuprofen.html"
   }
 ]
