@@ -14,9 +14,25 @@ let currentPage = 1;
 const urlParams = new URLSearchParams(window.location.search);
 const categoryFromUrl = urlParams.get("category");
 
-if (categoryFromUrl === "medicines" || categoryFromUrl === "devices") {
+const allowedCategories = ["medicines", "devices"];
+const cleanParams = new URLSearchParams();
+
+if (allowedCategories.includes(categoryFromUrl)) {
   categoryFilter.value = categoryFromUrl;
+  cleanParams.set("category", categoryFromUrl);
 }
+
+const cleanQuery = cleanParams.toString();
+
+const cleanUrl =
+  window.location.pathname +
+  (cleanQuery ? `?${cleanQuery}` : "") +
+  window.location.hash;
+
+if (window.location.search !== (cleanQuery ? `?${cleanQuery}` : "")) {
+  window.history.replaceState(null, "", cleanUrl);
+}
+
 async function loadProducts() {
   try {
     const [medicinesResponse, devicesResponse] = await Promise.all([
